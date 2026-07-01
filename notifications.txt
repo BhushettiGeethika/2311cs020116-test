@@ -1,0 +1,11 @@
+Notification1,90
+Notification2,70
+Notification3,95
+Notification4,60
+Notification5,85
+Notification6,80
+Notification7,75
+Notification8,99
+Notification9,88
+Notification10,77
+Notification11,92
